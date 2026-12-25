@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ساعي: بريد شركتك بلا رسالة منسية</title>
+<link rel="icon" href="/static/favicon.svg">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/inbox"><img src="/static/favicon.svg" alt="" width="32" height="32"><b>ساعي</b></a>
+  <nav aria-label="الأقسام">
+    <a href="#/inbox">البريد</a>
+    <a href="#/watch">المتابعة</a>
+    <a href="#/facts">معلومات الشركة</a>
+    <a href="#/accuracy">الدقة</a>
+  </nav>
+  <span id="mode"></span>
+  <label class="who">الموظف <select id="who"></select><b id="me" hidden></b></label>
+</header>
+<main id="main"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

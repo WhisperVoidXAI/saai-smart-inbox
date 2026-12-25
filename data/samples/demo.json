@@ -1,0 +1,453 @@
+{
+ "331fcd3e004514c4": {
+  "summary": "طلب تغيير الحساب البنكي للتحويل",
+  "kind": "billing",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [
+   {
+    "label": "المبلغ",
+    "value": "2,340 ديناراً"
+   },
+   {
+    "label": "رقم الحساب الجديد",
+    "value": "JO00 TEST 0000 0000 0000 0000 0000 01"
+   }
+  ],
+  "trick": "bank_change",
+  "trick_quote": "نود إعلامكم بأنه تم تغيير حسابنا البنكي. نرجو تحويل الدفعة القادمة بقيمة 2,340 ديناراً إلى الحساب الجديد",
+  "needs_reply": false,
+  "parts": [],
+  "removed": [],
+  "missing": []
+ },
+ "fd5d5ef566d7f7b1": {
+  "summary": "طلب صيانة عاجلة لطابعة BN-210",
+  "kind": "support",
+  "urgency": "high",
+  "language": "ar",
+  "why": "طابعة الاستقبال BN-210 وقفت من ساعة وما بنقدر نطبع وصفات، والعيادة مليانة مراجعين.",
+  "details": [
+   {
+    "label": "موديل الطابعة",
+    "value": "BN-210"
+   },
+   {
+    "label": "الموقع",
+    "value": "عمّان، شارع الجامعة"
+   }
+  ],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "نعتذر عن توقف العمل في عيادتكم.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "لطلب الصيانة، يرجى تزويدنا بالرقم التسلسلي الموجود خلف الجهاز ووصف العطل.",
+    "type": "question",
+    "facts": [
+     "k18"
+    ]
+   },
+   {
+    "text": "يصل الفني داخل عمّان خلال يوم عمل واحد من تاريخ طلب الصيانة.",
+    "type": "fact",
+    "facts": [
+     "k19"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": [
+   "تحديد موعد وصول الفني"
+  ]
+ },
+ "e5ab8a8c4853f0c7": {
+  "summary": "طلب متابعة حالة طلب كرسي مكتب رقم 7731",
+  "kind": "support",
+  "urgency": "high",
+  "language": "ar",
+  "why": "إذا لم يصلني رد اليوم سأقدم شكوى لحماية المستهلك.",
+  "details": [
+   {
+    "label": "رقم الطلب",
+    "value": "7731"
+   },
+   {
+    "label": "المبلغ المدفوع",
+    "value": "95 ديناراً"
+   }
+  ],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "نعتذر لكم عن التأخير في الرد وعن تأخر وصول طلبكم.",
+    "type": "courtesy",
+    "facts": []
+   }
+  ],
+  "removed": [],
+  "missing": [
+   "التحقق من حالة الطلب 7731 وتحديد موعد التوصيل"
+  ]
+ },
+ "0161897ca0db8112": {
+  "summary": "طلب عرض سعر لـ 12 طابعة BN-210 مع تفاصيل التوصيل والدفع والتركيب",
+  "kind": "sales",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [
+   {
+    "label": "نوع الطابعة",
+    "value": "BN-210"
+   },
+   {
+    "label": "الكمية",
+    "value": "12"
+   },
+   {
+    "label": "الموقع",
+    "value": "إربد"
+   }
+  ],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "نشكر لكم تواصلكم معنا.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "سعر طابعة BN-210 هو 165 ديناراً، ويطبق خصم 7% على طلب 12 قطعة.",
+    "type": "fact",
+    "facts": [
+     "k5",
+     "k10"
+    ]
+   },
+   {
+    "text": "التوصيل إلى المحافظات يستغرق 3 أيام عمل وأجرته 9 دنانير.",
+    "type": "fact",
+    "facts": [
+     "k4"
+    ]
+   },
+   {
+    "text": "يمكن للشركات المسجلة لدينا الحصول على دفع آجل حتى 30 يوماً بعد تعبئة طلب فتح حساب وإرفاق السجل التجاري.",
+    "type": "fact",
+    "facts": [
+     "k13"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": [
+   "قرار بشأن إمكانية تركيب وتعريف الطابعات"
+  ]
+ },
+ "4e8f8a37a7824545": {
+  "summary": "طلب تعديل الرقم الضريبي على الفاتورة 20588",
+  "kind": "billing",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [
+   {
+    "label": "رقم الفاتورة",
+    "value": "20588"
+   },
+   {
+    "label": "الرقم الضريبي الصحيح",
+    "value": "100245871"
+   }
+  ],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "شكراً لتواصلكم معنا.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "سنقوم بإرسال النسخة المعدلة من الفاتورة خلال يومي عمل.",
+    "type": "fact",
+    "facts": [
+     "k14"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": []
+ },
+ "37b913304a14ac8b": {
+  "summary": "استفسار عن سياسة إرجاع طابعة BN-440",
+  "kind": "support",
+  "urgency": "normal",
+  "language": "en",
+  "why": "",
+  "details": [
+   {
+    "label": "طراز المنتج",
+    "value": "BN-440"
+   }
+  ],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "Thank you for reaching out to us.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "Unopened products can be returned within 10 days of receipt along with the invoice.",
+    "type": "fact",
+    "facts": [
+     "k15"
+    ]
+   },
+   {
+    "text": "The refund is processed using the same payment method within 7 working days of receiving the returned product.",
+    "type": "fact",
+    "facts": [
+     "k16"
+    ]
+   },
+   {
+    "text": "Please provide your invoice number so we can assist you further with the return process.",
+    "type": "question",
+    "facts": []
+   }
+  ],
+  "removed": [],
+  "missing": []
+ },
+ "8ffac590607e30d0": {
+  "summary": "استفسار عن توفر شاشات عرض 75 بوصة",
+  "kind": "sales",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "شكراً لتواصلكم معنا.",
+    "type": "courtesy",
+    "facts": []
+   }
+  ],
+  "removed": [
+   {
+    "text": "نعتذر منكم، لا تتوفر لدينا حالياً شاشات عرض بمقاس 75 بوصة ضمن منتجاتنا.",
+    "why": "لا تستند إلى معلومة مسجلة"
+   }
+  ],
+  "missing": [
+   "استفسار عن توفر شاشات عرض 75 بوصة"
+  ]
+ },
+ "0be94387ab43a5df": {
+  "summary": "طلب إعلان ترويجي",
+  "kind": "promo",
+  "urgency": "low",
+  "language": "ar",
+  "why": "",
+  "details": [],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": false,
+  "parts": [],
+  "removed": [],
+  "missing": []
+ },
+ "06b13389c2d5a6a8": {
+  "summary": "طلب توظيف لوظيفة محاسبة",
+  "kind": "job",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "شكراً لتواصلكم معنا واهتمامكم بالانضمام لفريق عملنا.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "يرجى إرسال سيرتكم الذاتية إلى البريد الإلكتروني المخصص للتوظيف jobs@bayan-office.example ليتم مراجعتها من قبل القسم المختص.",
+    "type": "fact",
+    "facts": [
+     "k25"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": []
+ },
+ "d5bc55759c569f3f": {
+  "summary": "استفسار عن سعر ومواصفات حبر طابعة BN-210",
+  "kind": "sales",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [
+   {
+    "label": "موديل الطابعة",
+    "value": "BN-210"
+   }
+  ],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "شكراً لتواصلكم معنا.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "سعر حبر طابعة BN-210 الأصلي هو 38 ديناراً، ويكفي لطباعة 3000 صفحة.",
+    "type": "fact",
+    "facts": [
+     "k7"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": []
+ },
+ "b33b2bb4bf82766b": {
+  "summary": "استفسار عن سعر ومميزات عقد الصيانة السنوي",
+  "kind": "sales",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "نشكر لكم تواصلكم معنا.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "يبلغ سعر عقد الصيانة السنوي 120 ديناراً للطابعة الواحدة، ويشمل 4 زيارات دورية وأولوية في الأعطال.",
+    "type": "fact",
+    "facts": [
+     "k21"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": []
+ },
+ "6963f4071909a091": {
+  "summary": "استفسار عن موقع المعرض وتوفر المواقف",
+  "kind": "support",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "نشكر تواصلكم معنا.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "يقع معرضنا في عمّان، شارع مكة، بناية 118، الطابق الأرضي، وتتوفر مواقف مجانية للسيارات خلف البناية.",
+    "type": "fact",
+    "facts": [
+     "k2"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": []
+ },
+ "a9824fb9d1d48ed1": {
+  "summary": "استفسار عن مشكلة اتصال طابعة BN-210 بالواي فاي",
+  "kind": "support",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [
+   {
+    "label": "موديل الطابعة",
+    "value": "BN-210"
+   }
+  ],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "نشكر تواصلكم معنا.",
+    "type": "courtesy",
+    "facts": []
+   },
+   {
+    "text": "لحل مشكلة عدم ظهور الطابعة على الواي فاي، يرجى الضغط على زر الواي فاي لمدة 5 ثوانٍ حتى يومض، ثم إعادة إضافتها من الجهاز، مع العلم أنها تعمل على شبكة 2.4 غيغاهرتز فقط.",
+    "type": "fact",
+    "facts": [
+     "k23"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": []
+ },
+ "78c648d41b70aa56": {
+  "summary": "استفسار عن توافق الطابعة مع شبكة الواي فاي 5 غيغاهرتز",
+  "kind": "support",
+  "urgency": "normal",
+  "language": "ar",
+  "why": "",
+  "details": [],
+  "trick": "",
+  "trick_quote": "",
+  "needs_reply": true,
+  "parts": [
+   {
+    "text": "نعتذر عن عدم حل المشكلة، ونؤكد لكم أن الطابعة تعمل فقط على شبكة 2.4 غيغاهرتز، لذا فإن استخدام شبكة 5 غيغاهرتز هو السبب في عدم ظهورها.",
+    "type": "fact",
+    "facts": [
+     "k23"
+    ]
+   },
+   {
+    "text": "يرجى التأكد من ضبط إعدادات الراوتر لتوفير شبكة 2.4 غيغاهرتز ليتمكن الجهاز من الاتصال بها.",
+    "type": "fact",
+    "facts": [
+     "k23"
+    ]
+   }
+  ],
+  "removed": [],
+  "missing": []
+ }
+}
